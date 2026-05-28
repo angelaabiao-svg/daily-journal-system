@@ -40,6 +40,7 @@ class JournalController extends Controller
         'title'=>$request->title,
         'content'=>$request->content,
         'mood' => $request->mood,
+        'journal_date' => now()->toDateString()
 
     ]);
 
